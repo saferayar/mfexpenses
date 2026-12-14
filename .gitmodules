@@ -1,0 +1,15 @@
+[submodule "laravel-expenses-app"]
+	path = laravel-expenses-app
+	url = ./laravel-expenses-app
+[submodule "mftests/expenses-api"]
+	path = mftests/expenses-api
+	url = ./mftests/expenses-api
+[submodule "mftests/mf-create-expense"]
+	path = mftests/mf-create-expense
+	url = ./mftests/mf-create-expense
+[submodule "mftests/mf-list-expenses"]
+	path = mftests/mf-list-expenses
+	url = ./mftests/mf-list-expenses
+[submodule "mftests/single-spa-root"]
+	path = mftests/single-spa-root
+	url = ./mftests/single-spa-root
